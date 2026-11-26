@@ -1,0 +1,22 @@
+# Output files (generated at runtime)
+cu_impact_tracker.csv
+analysis/
+logs/
+
+# Config with real credentials (use impact_config.sample.json as template)
+impact_config.json
+
+# Temporary scripts and data
+_*.py
+model_data_*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv312/
+.token_cache
+
+# IDE
+.vscode/
+*.code-workspace

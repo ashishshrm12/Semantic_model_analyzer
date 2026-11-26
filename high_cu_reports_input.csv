@@ -1,0 +1,2 @@
+SemanticModelName,WorkspaceName,CapacityName,TargetCapacityName,CU_30Day,ActiveDays,ReportOwnerEmail,WorkspaceOwnerEmail
+MY_dummy_set, ABCD,Dev,,1111,5,abc@myorganization.com,xyz@myorganization.com
